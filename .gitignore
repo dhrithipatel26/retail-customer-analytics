@@ -221,3 +221,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Protect database credentials
+.env
+.env.*
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+
+# Ignore downloaded ZIP archives
+*.zip
